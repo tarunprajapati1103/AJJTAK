@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/AJJTAK/static/css/main.31d6cfe0.css",
+    "main.js": "/AJJTAK/static/js/main.3136b4e8.js",
+    "static/js/453.49c13d3b.chunk.js": "/AJJTAK/static/js/453.49c13d3b.chunk.js",
+    "static/media/loading.gif": "/AJJTAK/static/media/loading.d3fbaf2b81fd92c49692.gif",
+    "index.html": "/AJJTAK/index.html",
+    "main.3136b4e8.js.map": "/AJJTAK/static/js/main.3136b4e8.js.map",
+    "453.49c13d3b.chunk.js.map": "/AJJTAK/static/js/453.49c13d3b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.31d6cfe0.css",
+    "static/js/main.3136b4e8.js"
+  ]
+}
